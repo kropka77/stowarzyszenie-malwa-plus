@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://stowarzyszeniemalwaplus.framer.website/sitemap.xml

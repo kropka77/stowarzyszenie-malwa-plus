@@ -1,0 +1,19 @@
+/runtime/*
+  Cache-Control: public, max-age=31536000, immutable
+  Accept-Ranges: bytes
+/data/*
+  Cache-Control: public, max-age=31536000, immutable
+  Accept-Ranges: bytes
+/*.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+# NCE_FRAMER_PERFORMANCE_START
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+/runtime/*
+  Cache-Control: public, max-age=31536000, immutable
+  Accept-Ranges: bytes
+/data/*
+  Cache-Control: public, max-age=31536000, immutable
+  Accept-Ranges: bytes
+# NCE_FRAMER_PERFORMANCE_END

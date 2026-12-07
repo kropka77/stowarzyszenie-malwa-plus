@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "mode": "framer-self-hosted-mirror",
+  "sourceUrl": "https://stowarzyszeniemalwaplus.framer.website/",
+  "primaryOrigin": "https://stowarzyszeniemalwaplus.framer.website",
+  "complete": true,
+  "stats": {
+    "routes": 1,
+    "files": 127,
+    "dependencyEdges": 325,
+    "unresolvedDependencies": 0,
+    "incompleteFiles": 0,
+    "searchIndexes": 2,
+    "missingSearchIndexes": 0,
+    "cmsDetailRoutes": 0,
+    "cmsTemplates": 0,
+    "cmsRouteIssues": 0,
+    "cmsBinaryFiles": 3
+  },
+  "routes": [
+    {
+      "path": "/",
+      "sourceUrl": "https://stowarzyszeniemalwaplus.framer.website/",
+      "htmlFile": "index.html",
+      "routeId": "augiA20Il",
+      "routePattern": "/",
+      "localeId": "default"
+    }
+  ],
+  "cms": {
+    "complete": true,
+    "detailRoutes": 0,
+    "binaryFiles": 3,
+    "templates": [],
+    "routeIssues": []
+  },
+  "searchIndexes": [
+    {
+      "sourceUrl": "https://framerusercontent.com/sites/1sfWiOPz8DDzwYuKfnp8RF/searchIndex-4uyyLM2FSPA1.json",
+      "localFile": "data/framer/searchindex-4uyylm2fspa1-102lroi.json"
+    },
+    {
+      "sourceUrl": "https://framerusercontent.com/sites/1sfWiOPz8DDzwYuKfnp8RF/searchIndex-aGRwF9C4mtnI.json",
+      "localFile": "data/framer/searchindex-agrwf9c4mtni-11wm3ws.json"
+    }
+  ],
+  "unresolvedDependencies": [],
+  "incompleteFiles": []
+}

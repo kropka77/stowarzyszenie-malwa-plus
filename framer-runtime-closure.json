@@ -1,0 +1,45 @@
+{
+  "version": 7,
+  "complete": true,
+  "entries": [
+    "https://framerusercontent.com/sites/1sfWiOPz8DDzwYuKfnp8RF/DBGeY4uA1smAPcsOu28Qgp_ERQVmKD89gFj5TOpWb9c.BeqwMcw6.mjs",
+    "https://framerusercontent.com/sites/1sfWiOPz8DDzwYuKfnp8RF/framer.Djrr-Zp2.mjs",
+    "https://framerusercontent.com/sites/1sfWiOPz8DDzwYuKfnp8RF/motion.CuwoY8aL.mjs",
+    "https://framerusercontent.com/sites/1sfWiOPz8DDzwYuKfnp8RF/react.Dxe_2v0O.mjs",
+    "https://framerusercontent.com/sites/1sfWiOPz8DDzwYuKfnp8RF/rolldown-runtime.Bi-D_2cA.mjs",
+    "https://framerusercontent.com/sites/1sfWiOPz8DDzwYuKfnp8RF/script_main.BVVL_HBH.mjs",
+    "https://framerusercontent.com/sites/1sfWiOPz8DDzwYuKfnp8RF/shared-lib.vh68iwK_.mjs",
+    "https://framerusercontent.com/sites/1sfWiOPz8DDzwYuKfnp8RF/toplevel-deps.DHjIyk5d.mjs"
+  ],
+  "runtimeFiles": [
+    "runtime/framer/modules/ArAF1HGaDXGataL4zs5t/tKh1IfgtNd9fwkir4grh/DJimXySX0-0.js",
+    "runtime/framer/modules/ArAF1HGaDXGataL4zs5t/tKh1IfgtNd9fwkir4grh/DJimXySX0-1.js",
+    "runtime/framer/modules/ArAF1HGaDXGataL4zs5t/tKh1IfgtNd9fwkir4grh/DJimXySX0.js",
+    "runtime/framer/modules/Rp17lEifAWkwXI3BwNih/Nluf2f7qhpP9jZIvRK3f/Kx6Sy58Wk-0.js",
+    "runtime/framer/modules/Rp17lEifAWkwXI3BwNih/Nluf2f7qhpP9jZIvRK3f/Kx6Sy58Wk-1.js",
+    "runtime/framer/modules/Rp17lEifAWkwXI3BwNih/Nluf2f7qhpP9jZIvRK3f/Kx6Sy58Wk.js",
+    "runtime/framer/sites/1sfWiOPz8DDzwYuKfnp8RF/9TottQz8oQxV7kmpGY3SG-lOU4oBUkN-u1vSr9Z2Y3M.Dk5UHemU.mjs",
+    "runtime/framer/sites/1sfWiOPz8DDzwYuKfnp8RF/DBGeY4uA1smAPcsOu28Qgp_ERQVmKD89gFj5TOpWb9c.BeqwMcw6.mjs",
+    "runtime/framer/sites/1sfWiOPz8DDzwYuKfnp8RF/PX9hIOIVM.ipKmX705.mjs",
+    "runtime/framer/sites/1sfWiOPz8DDzwYuKfnp8RF/SitesNotFoundPage.js@1.4.BhjaQt7S.mjs",
+    "runtime/framer/sites/1sfWiOPz8DDzwYuKfnp8RF/b7V7uw2PUwihy0ZubrH_qOJD672LpyAKT8FEgfOIdP8.CoJ6Xvf7.mjs",
+    "runtime/framer/sites/1sfWiOPz8DDzwYuKfnp8RF/framer.Djrr-Zp2.mjs",
+    "runtime/framer/sites/1sfWiOPz8DDzwYuKfnp8RF/motion.CuwoY8aL.mjs",
+    "runtime/framer/sites/1sfWiOPz8DDzwYuKfnp8RF/react.Dxe_2v0O.mjs",
+    "runtime/framer/sites/1sfWiOPz8DDzwYuKfnp8RF/rolldown-runtime.Bi-D_2cA.mjs",
+    "runtime/framer/sites/1sfWiOPz8DDzwYuKfnp8RF/script_main.BVVL_HBH.mjs",
+    "runtime/framer/sites/1sfWiOPz8DDzwYuKfnp8RF/shared-lib.vh68iwK_.mjs",
+    "runtime/framer/sites/1sfWiOPz8DDzwYuKfnp8RF/toplevel-deps.DHjIyk5d.mjs"
+  ],
+  "sourceMapFiles": 11,
+  "dependencyEdges": 194,
+  "externalLibraries": {
+    "policy": "preserve-remote-cdn",
+    "references": 0
+  },
+  "hostedTelemetry": {
+    "policy": "strip-html-and-block-runtime",
+    "sourceReferences": 1
+  },
+  "issues": []
+}

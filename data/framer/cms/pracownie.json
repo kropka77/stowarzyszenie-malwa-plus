@@ -1,0 +1,228 @@
+{
+  "collection": "Pracownie",
+  "moduleId": "DJimXySX0",
+  "fields": [
+    {
+      "id": "AS2crLRNs",
+      "title": "Numer",
+      "type": "String"
+    },
+    {
+      "id": "createdAt",
+      "title": "Created",
+      "type": "Date"
+    },
+    {
+      "id": "h2YkrXrd_",
+      "title": "Opis zdjęcia (do zrobienia)",
+      "type": "String"
+    },
+    {
+      "id": "id",
+      "title": "id",
+      "type": "String"
+    },
+    {
+      "id": "mb8ao7I6B",
+      "title": "Zdjęcie",
+      "type": "ResponsiveImage"
+    },
+    {
+      "id": "nextItemId",
+      "title": "Next",
+      "type": "String"
+    },
+    {
+      "id": "previousItemId",
+      "title": "Previous",
+      "type": "String"
+    },
+    {
+      "id": "TDaZM7QKO",
+      "title": "Krxf3tki opis",
+      "type": "String"
+    },
+    {
+      "id": "updatedAt",
+      "title": "Updated",
+      "type": "Date"
+    },
+    {
+      "id": "vkBYrAG8y",
+      "title": "Opis",
+      "type": "RichText"
+    },
+    {
+      "id": "W9tvii66b",
+      "title": "Nazwa",
+      "type": "String"
+    },
+    {
+      "id": "yRj_NlbWi",
+      "title": "Slug",
+      "type": "String"
+    }
+  ],
+  "locales": {
+    "default": [
+      {
+        "id": "TYPbAdSsB",
+        "Created": "2026-11-02T14:18:02.570Z",
+        "Updated": "2026-11-02T14:18:02.570Z",
+        "Next": "Ls_f6Ee2F",
+        "Nazwa": "Ceramiczno-florystyczna",
+        "Slug": "ceramiczno-florystyczna",
+        "Numer": "01",
+        "Krxf3tki opis": "Glina, koło garncarskie i kompozycje z kwiatów.",
+        "Opis": "[1,[4,\"p\",{\"dir\":\"auto\"}],[4,\"p\",{\"dir\":\"auto\"}]]",
+        "Zdjęcie": {
+          "src": "/assets/images/j6dcqiccx7cdxhdtddy7giuse-1kbfesq.jpg",
+          "srcSet": "/assets/images/j6dcqiccx7cdxhdtddy7giuse-140umdo.jpg 512w, /assets/images/j6dcqiccx7cdxhdtddy7giuse-1a9edqv.jpg 1024w, /assets/images/j6dcqiccx7cdxhdtddy7giuse-1kbfesq.jpg 1200w",
+          "pixelWidth": 1200,
+          "pixelHeight": 800,
+          "alt": "Dłonie formujące glinianą miskę na kole garncarskim"
+        },
+        "Opis zdjęcia (do zrobienia)": "miski i wazony z pracowni ceramicznej"
+      },
+      {
+        "id": "Ls_f6Ee2F",
+        "Created": "2026-11-02T14:18:02.581Z",
+        "Updated": "2026-11-02T14:18:02.581Z",
+        "Previous": "TYPbAdSsB",
+        "Next": "DW03fbJoj",
+        "Nazwa": "Stolarska",
+        "Slug": "stolarska",
+        "Numer": "02",
+        "Krxf3tki opis": "Karmniki, skrzynki i drobne meble ogrodowe.",
+        "Opis": "[1,[4,\"p\",{\"dir\":\"auto\"}],[4,\"p\",{\"dir\":\"auto\"}]]",
+        "Zdjęcie": {
+          "src": "/assets/images/tbemf1cywdfqksrzby7kyz9jdss-1ghwemk.jpg",
+          "srcSet": "/assets/images/tbemf1cywdfqksrzby7kyz9jdss-1hq9m6m.jpg 512w, /assets/images/tbemf1cywdfqksrzby7kyz9jdss-1jrbkh9.jpg 1024w, /assets/images/tbemf1cywdfqksrzby7kyz9jdss-1ghwemk.jpg 1200w",
+          "pixelWidth": 1200,
+          "pixelHeight": 800,
+          "alt": "Narzędzia stolarskie zawieszone na ścianie warsztatu"
+        },
+        "Opis zdjęcia (do zrobienia)": "karmnik ze stolarni"
+      },
+      {
+        "id": "DW03fbJoj",
+        "Created": "2026-11-02T14:18:02.583Z",
+        "Updated": "2026-11-02T14:18:02.583Z",
+        "Previous": "Ls_f6Ee2F",
+        "Next": "u7Via1UCD",
+        "Nazwa": "Kulinarna",
+        "Slug": "kulinarna",
+        "Numer": "03",
+        "Krxf3tki opis": "Wspólne gotowanie, pieczenie i nakrywanie do stołu.",
+        "Opis": "[1,[4,\"p\",{\"dir\":\"auto\"}],[4,\"p\",{\"dir\":\"auto\"}]]",
+        "Zdjęcie": {
+          "src": "/assets/images/xn3nevncondxmkyyhtlu6kdckla-19uog2t.jpg",
+          "srcSet": "/assets/images/xn3nevncondxmkyyhtlu6kdckla-065n08r.jpg 512w, /assets/images/xn3nevncondxmkyyhtlu6kdckla-0gfbyui.jpg 1024w, /assets/images/xn3nevncondxmkyyhtlu6kdckla-19uog2t.jpg 1200w",
+          "pixelWidth": 1200,
+          "pixelHeight": 800,
+          "alt": "Dłonie wyrabiające ciasto na stolnicy"
+        },
+        "Opis zdjęcia (do zrobienia)": "stół nakryty do wspólnego obiadu"
+      },
+      {
+        "id": "u7Via1UCD",
+        "Created": "2026-11-02T14:18:02.585Z",
+        "Updated": "2026-11-02T14:18:02.585Z",
+        "Previous": "DW03fbJoj",
+        "Next": "DS6UVDRzv",
+        "Nazwa": "Rękodzielniczo-szwalnicza",
+        "Slug": "rekodzielniczo-szwalnicza",
+        "Numer": "04",
+        "Krxf3tki opis": "Szycie, haft i drobne rzeczy na kiermasze.",
+        "Opis": "[1,[4,\"p\",{\"dir\":\"auto\"}],[4,\"p\",{\"dir\":\"auto\"}]]",
+        "Zdjęcie": {
+          "src": "/assets/images/pddilju2kegwdbapg9zgdorbnhk-0zygh2e.jpg",
+          "srcSet": "/assets/images/pddilju2kegwdbapg9zgdorbnhk-0l8a5a8.jpg 512w, /assets/images/pddilju2kegwdbapg9zgdorbnhk-15tzs3n.jpg 1024w, /assets/images/pddilju2kegwdbapg9zgdorbnhk-0zygh2e.jpg 1200w",
+          "pixelWidth": 1200,
+          "pixelHeight": 914,
+          "alt": "Szycie na maszynie – dłonie prowadzą materiał"
+        },
+        "Opis zdjęcia (do zrobienia)": "szyte torby i haftowane serwetki"
+      },
+      {
+        "id": "DS6UVDRzv",
+        "Created": "2026-11-02T14:18:02.587Z",
+        "Updated": "2026-11-02T14:18:02.587Z",
+        "Previous": "u7Via1UCD",
+        "Next": "OhXsRc4NV",
+        "Nazwa": "Plastyczna",
+        "Slug": "plastyczna",
+        "Numer": "05",
+        "Krxf3tki opis": "Malowanie, rysunek i dekoracje na święta.",
+        "Opis": "[1,[4,\"p\",{\"dir\":\"auto\"}],[4,\"p\",{\"dir\":\"auto\"}]]",
+        "Zdjęcie": {
+          "src": "/assets/images/pelombbienzozfdiiey6w706p7m-00fn2rp.jpg",
+          "srcSet": "/assets/images/pelombbienzozfdiiey6w706p7m-13j7rvr.jpg 512w, /assets/images/pelombbienzozfdiiey6w706p7m-0fi3yqk.jpg 1024w, /assets/images/pelombbienzozfdiiey6w706p7m-00fn2rp.jpg 1200w",
+          "pixelWidth": 1200,
+          "pixelHeight": 900,
+          "alt": "Malowanie farbami akwarelowymi przy stole"
+        },
+        "Opis zdjęcia (do zrobienia)": "obrazy uczestników na sztalugach"
+      },
+      {
+        "id": "OhXsRc4NV",
+        "Created": "2026-11-02T14:18:02.588Z",
+        "Updated": "2026-11-02T14:18:02.588Z",
+        "Previous": "DS6UVDRzv",
+        "Next": "wjLq9MsJN",
+        "Nazwa": "Komputerowa",
+        "Slug": "komputerowa",
+        "Numer": "06",
+        "Krxf3tki opis": "Komputer, internet i bezpieczne korzystanie z sieci.",
+        "Opis": "[1,[4,\"p\",{\"dir\":\"auto\"}],[4,\"p\",{\"dir\":\"auto\"}]]",
+        "Zdjęcie": {
+          "src": "/assets/images/yriptsmps8lgd4e44fuvgdcrpu-09yliht.jpg",
+          "srcSet": "/assets/images/yriptsmps8lgd4e44fuvgdcrpu-0mr5sa3.jpg 512w, /assets/images/yriptsmps8lgd4e44fuvgdcrpu-0fguvsa.jpg 1024w, /assets/images/yriptsmps8lgd4e44fuvgdcrpu-09yliht.jpg 1200w",
+          "pixelWidth": 1200,
+          "pixelHeight": 798,
+          "alt": "Dłonie piszące na klawiaturze laptopa"
+        },
+        "Opis zdjęcia (do zrobienia)": "stanowiska w pracowni komputerowej"
+      },
+      {
+        "id": "wjLq9MsJN",
+        "Created": "2026-11-02T14:18:02.589Z",
+        "Updated": "2026-11-02T14:18:02.589Z",
+        "Previous": "OhXsRc4NV",
+        "Next": "whMfpz4yp",
+        "Nazwa": "Umiejętności społecznych",
+        "Slug": "umiejetnosci-spolecznych",
+        "Numer": "07",
+        "Krxf3tki opis": "Codzienne sprawy: zakupy, urzędy, rozmowa i współpraca.",
+        "Opis": "[1,[4,\"p\",{\"dir\":\"auto\"}],[4,\"p\",{\"dir\":\"auto\"}]]",
+        "Zdjęcie": {
+          "src": "/assets/images/frhsjhufldqcextlfckajx7wxii-1jema42.jpg",
+          "srcSet": "/assets/images/frhsjhufldqcextlfckajx7wxii-032bbic.jpg 512w, /assets/images/frhsjhufldqcextlfckajx7wxii-1cjmnu3.jpg 1024w, /assets/images/frhsjhufldqcextlfckajx7wxii-1jema42.jpg 1200w",
+          "pixelWidth": 1200,
+          "pixelHeight": 675,
+          "alt": "Wspólna gra planszowa przy stole"
+        },
+        "Opis zdjęcia (do zrobienia)": "zajęcia w grupie przy stole"
+      },
+      {
+        "id": "whMfpz4yp",
+        "Created": "2026-11-02T14:18:02.590Z",
+        "Updated": "2026-11-02T14:18:02.590Z",
+        "Previous": "wjLq9MsJN",
+        "Nazwa": "Ekonomiczna",
+        "Slug": "ekonomiczna",
+        "Numer": "08",
+        "Krxf3tki opis": "Liczenie pieniędzy, planowanie wydatków i zakupy.",
+        "Opis": "[1,[4,\"p\",{\"dir\":\"auto\"}],[4,\"p\",{\"dir\":\"auto\"}]]",
+        "Zdjęcie": {
+          "src": "/assets/images/c9ez1fjbea53ktlfnycddlosa-0smwbex.jpg",
+          "srcSet": "/assets/images/c9ez1fjbea53ktlfnycddlosa-0d69qf7.jpg 512w, /assets/images/c9ez1fjbea53ktlfnycddlosa-0jtcgcg.jpg 1024w, /assets/images/c9ez1fjbea53ktlfnycddlosa-0smwbex.jpg 1200w",
+          "pixelWidth": 1200,
+          "pixelHeight": 801,
+          "alt": "Dłonie układające monety w stosy"
+        },
+        "Opis zdjęcia (do zrobienia)": "pracownia ekonomiczna"
+      }
+    ]
+  }
+}

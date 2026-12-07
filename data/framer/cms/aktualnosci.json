@@ -1,0 +1,115 @@
+{
+  "collection": "Aktualności",
+  "moduleId": "Kx6Sy58Wk",
+  "fields": [
+    {
+      "id": "createdAt",
+      "title": "Created",
+      "type": "Date"
+    },
+    {
+      "id": "E1QaU74_A",
+      "title": "Kategoria",
+      "type": "Enum"
+    },
+    {
+      "id": "FiGqg2PTI",
+      "title": "Data",
+      "type": "Date"
+    },
+    {
+      "id": "id",
+      "title": "id",
+      "type": "String"
+    },
+    {
+      "id": "nextItemId",
+      "title": "Next",
+      "type": "String"
+    },
+    {
+      "id": "OX1q2HT4M",
+      "title": "Treść",
+      "type": "RichText"
+    },
+    {
+      "id": "previousItemId",
+      "title": "Previous",
+      "type": "String"
+    },
+    {
+      "id": "PyfYxXgMy",
+      "title": "Slug",
+      "type": "String"
+    },
+    {
+      "id": "qll5_I1Y_",
+      "title": "Zdjęcie głxf3wne",
+      "type": "ResponsiveImage"
+    },
+    {
+      "id": "XeznN2oPi",
+      "title": "Zdjęcie",
+      "type": "ResponsiveImage"
+    },
+    {
+      "id": "updatedAt",
+      "title": "Updated",
+      "type": "Date"
+    },
+    {
+      "id": "UUR8y5L3m",
+      "title": "Zajawka",
+      "type": "String"
+    },
+    {
+      "id": "yImIDp14L",
+      "title": "Tytuł",
+      "type": "String"
+    }
+  ],
+  "locales": {
+    "default": [
+      {
+        "id": "nXKgboKed",
+        "Created": "2026-11-02T14:18:02.697Z",
+        "Updated": "2026-11-02T14:18:02.697Z",
+        "Next": "xcA7nDwfD",
+        "Tytuł": "Jesienny kiermasz prac uczestników",
+        "Slug": "jesienny-kiermasz",
+        "Data": "2026-10-20T00:00:00.000Z",
+        "Kategoria": "IfXuoldKG",
+        "Zajawka": "Ceramika, karmniki i szyte torby z naszych pracowni. Dochód przeznaczamy na materiały do zajęć.",
+        "Treść": "[1,[5,\"Na kiermaszu pokazaliśmy prace ze wszystkich pracowni: ceramikę, karmniki, szyte torby i kartki. Dziękujemy wszystkim, którzy przyszli i kupili coś dla siebie.\"]]",
+        "tAKQLyZHg": []
+      },
+      {
+        "id": "xcA7nDwfD",
+        "Created": "2026-11-02T14:18:02.701Z",
+        "Updated": "2026-11-02T14:18:02.701Z",
+        "Previous": "nXKgboKed",
+        "Next": "FLiOlzZcX",
+        "Tytuł": "Wycieczka do parku i ognisko",
+        "Slug": "wycieczka-do-parku",
+        "Data": "2026-10-08T00:00:00.000Z",
+        "Kategoria": "AQPbdTXWJ",
+        "Zajawka": "Spacer, ognisko i wspólne zdjęcia. Krótka relacja z wyjazdu całej grupy.",
+        "Treść": "[1,[5,\"Cała grupa wybrała się do parku. Był spacer, ognisko, kiełbaski i dużo rozmów przy ogniu.\"]]",
+        "tAKQLyZHg": []
+      },
+      {
+        "id": "FLiOlzZcX",
+        "Created": "2026-11-02T14:18:02.703Z",
+        "Updated": "2026-11-02T14:18:02.703Z",
+        "Previous": "xcA7nDwfD",
+        "Tytuł": "Próby do przedstawienia jasełkowego",
+        "Slug": "proby-jaselka",
+        "Data": "2026-09-24T00:00:00.000Z",
+        "Kategoria": "gV1c7Gz7R",
+        "Zajawka": "Uczestnicy szyją stroje i malują scenografię. Premiera w grudniu.",
+        "Treść": "[1,[5,\"Trwają próby do grudniowego przedstawienia. Uczestnicy sami szyją stroje i malują scenografię w pracowni plastycznej.\"]]",
+        "tAKQLyZHg": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,272 @@
+{
+  "version": 3,
+  "mode": "framer-static-pages-self-hosted-runtime-contract",
+  "sourceUrl": "https://stowarzyszeniemalwaplus.framer.website/",
+  "runtimeVersion": "1.2.0",
+  "fingerprint": "fb619f77",
+  "status": "attention",
+  "passed": true,
+  "runtimeReplayRecommended": true,
+  "stats": {
+    "routes": 1,
+    "capabilities": 7,
+    "contracts": 13,
+    "errors": 0,
+    "warnings": 4,
+    "infos": 1
+  },
+  "capabilities": [
+    {
+      "name": "cms",
+      "detected": true,
+      "evidence": [
+        "_nce/framer-cms-range.js",
+        "_nce/framer-runtime-assets.js",
+        "runtime/framer/modules/ArAF1HGaDXGataL4zs5t/tKh1IfgtNd9fwkir4grh/DJimXySX0.js",
+        "runtime/framer/modules/Rp17lEifAWkwXI3BwNih/Nluf2f7qhpP9jZIvRK3f/Kx6Sy58Wk.js",
+        "runtime/framer/sites/1sfWiOPz8DDzwYuKfnp8RF/DBGeY4uA1smAPcsOu28Qgp_ERQVmKD89gFj5TOpWb9c.BeqwMcw6.mjs",
+        "runtime/framer/sites/1sfWiOPz8DDzwYuKfnp8RF/framer.Djrr-Zp2.mjs",
+        "runtime/framer/sites/1sfWiOPz8DDzwYuKfnp8RF/script_main.BVVL_HBH.mjs"
+      ]
+    },
+    {
+      "name": "code-components",
+      "detected": true,
+      "evidence": [
+        "runtime/framer/modules/ArAF1HGaDXGataL4zs5t/tKh1IfgtNd9fwkir4grh/DJimXySX0-0.js",
+        "runtime/framer/modules/ArAF1HGaDXGataL4zs5t/tKh1IfgtNd9fwkir4grh/DJimXySX0-1.js",
+        "runtime/framer/modules/ArAF1HGaDXGataL4zs5t/tKh1IfgtNd9fwkir4grh/DJimXySX0.js",
+        "runtime/framer/modules/Rp17lEifAWkwXI3BwNih/Nluf2f7qhpP9jZIvRK3f/Kx6Sy58Wk-0.js",
+        "runtime/framer/modules/Rp17lEifAWkwXI3BwNih/Nluf2f7qhpP9jZIvRK3f/Kx6Sy58Wk.js",
+        "runtime/framer/sites/1sfWiOPz8DDzwYuKfnp8RF/9TottQz8oQxV7kmpGY3SG-lOU4oBUkN-u1vSr9Z2Y3M.Dk5UHemU.mjs",
+        "runtime/framer/sites/1sfWiOPz8DDzwYuKfnp8RF/DBGeY4uA1smAPcsOu28Qgp_ERQVmKD89gFj5TOpWb9c.BeqwMcw6.mjs",
+        "runtime/framer/sites/1sfWiOPz8DDzwYuKfnp8RF/PX9hIOIVM.ipKmX705.mjs",
+        "runtime/framer/sites/1sfWiOPz8DDzwYuKfnp8RF/SitesNotFoundPage.js@1.4.BhjaQt7S.mjs",
+        "runtime/framer/sites/1sfWiOPz8DDzwYuKfnp8RF/b7V7uw2PUwihy0ZubrH_qOJD672LpyAKT8FEgfOIdP8.CoJ6Xvf7.mjs",
+        "runtime/framer/sites/1sfWiOPz8DDzwYuKfnp8RF/framer.Djrr-Zp2.mjs",
+        "runtime/framer/sites/1sfWiOPz8DDzwYuKfnp8RF/shared-lib.vh68iwK_.mjs"
+      ]
+    },
+    {
+      "name": "custom-events",
+      "detected": true,
+      "evidence": [
+        "runtime/framer/sites/1sfWiOPz8DDzwYuKfnp8RF/framer.Djrr-Zp2.mjs",
+        "runtime/framer/sites/1sfWiOPz8DDzwYuKfnp8RF/motion.CuwoY8aL.mjs",
+        "runtime/framer/sites/1sfWiOPz8DDzwYuKfnp8RF/react.Dxe_2v0O.mjs",
+        "runtime/framer/sites/1sfWiOPz8DDzwYuKfnp8RF/script_main.BVVL_HBH.mjs"
+      ]
+    },
+    {
+      "name": "dynamic-assets",
+      "detected": true,
+      "evidence": [
+        "runtime/framer/modules/ArAF1HGaDXGataL4zs5t/tKh1IfgtNd9fwkir4grh/DJimXySX0.js",
+        "runtime/framer/modules/Rp17lEifAWkwXI3BwNih/Nluf2f7qhpP9jZIvRK3f/Kx6Sy58Wk.js",
+        "runtime/framer/sites/1sfWiOPz8DDzwYuKfnp8RF/DBGeY4uA1smAPcsOu28Qgp_ERQVmKD89gFj5TOpWb9c.BeqwMcw6.mjs"
+      ]
+    },
+    {
+      "name": "hash-navigation",
+      "detected": true,
+      "evidence": [
+        "/#aktualnosci",
+        "/#jak-dolaczyc",
+        "/#kontakt",
+        "/#o-nas",
+        "/#pracownie",
+        "/#wesprzyj"
+      ]
+    },
+    {
+      "name": "history-navigation",
+      "detected": true,
+      "evidence": [
+        "runtime/framer/sites/1sfWiOPz8DDzwYuKfnp8RF/framer.Djrr-Zp2.mjs"
+      ]
+    },
+    {
+      "name": "storage",
+      "detected": true,
+      "evidence": [
+        "runtime/framer/sites/1sfWiOPz8DDzwYuKfnp8RF/framer.Djrr-Zp2.mjs"
+      ]
+    }
+  ],
+  "contracts": [
+    {
+      "id": "asset-closure:0e617329",
+      "kind": "asset-closure",
+      "expected": {
+        "complete": true,
+        "unresolvedDependencies": 0,
+        "incompleteFiles": 0
+      }
+    },
+    {
+      "id": "hosted-telemetry:658b7c43",
+      "kind": "hosted-telemetry",
+      "route": "/",
+      "source": "https://stowarzyszeniemalwaplus.framer.website/",
+      "expected": {
+        "eventsFramerScriptAbsent": true,
+        "runtimeRequestsBlockedBeforeHydration": true
+      }
+    },
+    {
+      "id": "internal-navigation:ad585d94",
+      "kind": "internal-navigation",
+      "route": "/",
+      "source": "https://stowarzyszeniemalwaplus.framer.website/unia-europejska",
+      "expected": {
+        "pathname": "/unia-europejska",
+        "documentNavigation": true
+      }
+    },
+    {
+      "id": "route-document:658b7c43",
+      "kind": "route-document",
+      "route": "/",
+      "source": "https://stowarzyszeniemalwaplus.framer.website/",
+      "expected": {
+        "htmlFile": "index.html",
+        "directRequestStatus": 200
+      }
+    },
+    {
+      "id": "runtime-preservation:658b7c43",
+      "kind": "runtime-preservation",
+      "route": "/",
+      "source": "https://stowarzyszeniemalwaplus.framer.website/",
+      "expected": {
+        "runtimeVersion": "1.2.0",
+        "framerRuntimePreserved": true,
+        "framerRuntimeSelfHosted": true,
+        "compatibilityAdapterAbsent": true,
+        "runtimeAssetBoundary": true,
+        "hostedTelemetryRemoved": true,
+        "publishedChromeSuppressed": true
+      }
+    },
+    {
+      "id": "same-document-hash:7c1adcec",
+      "kind": "same-document-hash",
+      "route": "/",
+      "source": "/#o-nas",
+      "expected": {
+        "pathname": "/",
+        "hash": "#o-nas",
+        "documentReload": false
+      }
+    },
+    {
+      "id": "same-document-hash:7e2f1f7e",
+      "kind": "same-document-hash",
+      "route": "/",
+      "source": "/#wesprzyj",
+      "expected": {
+        "pathname": "/",
+        "hash": "#wesprzyj",
+        "documentReload": false
+      }
+    },
+    {
+      "id": "same-document-hash:97f1abe8",
+      "kind": "same-document-hash",
+      "route": "/",
+      "source": "/#jak-dolaczyc",
+      "expected": {
+        "pathname": "/",
+        "hash": "#jak-dolaczyc",
+        "documentReload": false
+      }
+    },
+    {
+      "id": "same-document-hash:a6833904",
+      "kind": "same-document-hash",
+      "route": "/",
+      "source": "/#aktualnosci",
+      "expected": {
+        "pathname": "/",
+        "hash": "#aktualnosci",
+        "documentReload": false
+      }
+    },
+    {
+      "id": "same-document-hash:aae2febe",
+      "kind": "same-document-hash",
+      "route": "/",
+      "source": "/#kontakt",
+      "expected": {
+        "pathname": "/",
+        "hash": "#kontakt",
+        "documentReload": false
+      }
+    },
+    {
+      "id": "same-document-hash:d68f4352",
+      "kind": "same-document-hash",
+      "route": "/",
+      "source": "/#pracownie",
+      "expected": {
+        "pathname": "/",
+        "hash": "#pracownie",
+        "documentReload": false
+      }
+    },
+    {
+      "id": "search-index:4148c47c",
+      "kind": "search-index",
+      "source": "https://framerusercontent.com/sites/1sfWiOPz8DDzwYuKfnp8RF/searchIndex-aGRwF9C4mtnI.json",
+      "expected": {
+        "localFile": "data/framer/searchindex-agrwf9c4mtni-11wm3ws.json",
+        "mirrored": true
+      }
+    },
+    {
+      "id": "search-index:ec586c72",
+      "kind": "search-index",
+      "source": "https://framerusercontent.com/sites/1sfWiOPz8DDzwYuKfnp8RF/searchIndex-4uyyLM2FSPA1.json",
+      "expected": {
+        "localFile": "data/framer/searchindex-4uyylm2fspa1-102lroi.json",
+        "mirrored": true
+      }
+    }
+  ],
+  "findings": [
+    {
+      "severity": "info",
+      "code": "RUNTIME_REPLAY_RECOMMENDED",
+      "message": "This site contains interaction capabilities that require origin-vs-mirror browser replay for behavioral certification.",
+      "evidence": "custom-events"
+    },
+    {
+      "severity": "warning",
+      "code": "INTERNAL_ROUTE_NOT_CRAWLED",
+      "message": "Internal link on / targets route /unia-europejska, which is not in the crawl manifest.",
+      "route": "/",
+      "evidence": "https://stowarzyszeniemalwaplus.framer.website/unia-europejska"
+    },
+    {
+      "severity": "warning",
+      "code": "INTERNAL_ROUTE_NOT_CRAWLED",
+      "message": "Internal link on / targets route /unia-europejska, which is not in the crawl manifest.",
+      "route": "/",
+      "evidence": "https://stowarzyszeniemalwaplus.framer.website/unia-europejska"
+    },
+    {
+      "severity": "warning",
+      "code": "INTERNAL_ROUTE_NOT_CRAWLED",
+      "message": "Internal link on / targets route /unia-europejska, which is not in the crawl manifest.",
+      "route": "/",
+      "evidence": "https://stowarzyszeniemalwaplus.framer.website/unia-europejska"
+    },
+    {
+      "severity": "warning",
+      "code": "INTERNAL_ROUTE_NOT_CRAWLED",
+      "message": "Internal link on / targets route /unia-europejska, which is not in the crawl manifest.",
+      "route": "/",
+      "evidence": "https://stowarzyszeniemalwaplus.framer.website/unia-europejska"
+    }
+  ]
+}
